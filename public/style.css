@@ -1,0 +1,10 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; padding: 16px; }
+main { max-width: 640px; margin: 0 auto; }
+h1 small { font-size: 0.5em; opacity: 0.6; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+button { font: inherit; padding: 10px 16px; }
+#transcript { margin: 16px 0; max-height: 55vh; overflow-y: auto; }
+.turn { margin: 8px 0; padding: 8px 12px; border-radius: 8px; border: 1px solid #8886; }
+.turn.student { margin-left: 15%; }
+.turn.mentor { margin-right: 15%; }

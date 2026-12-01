@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İngilizce Mentörü</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main>
+    <h1>İngilizce Mentörü <small>prototip</small></h1>
+    <p id="status" role="status">Hazır. Kulaklık kullanman önerilir.</p>
+    <div class="controls">
+      <button id="start">Aramayı başlat</button>
+      <button id="stuck" disabled>Takıldım</button>
+      <button id="topic" disabled>Konu öner</button>
+      <button id="end" disabled>Dersi bitir</button>
+    </div>
+    <section aria-label="Konuşma dökümü" id="transcript" aria-live="polite"></section>
+    <details id="memory-panel">
+      <summary>Mentörün hafızası</summary>
+      <div id="memory"></div>
+    </details>
+  </main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
