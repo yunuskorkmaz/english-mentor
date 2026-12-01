@@ -25,5 +25,5 @@
 - SDK tarayıcıya dış CDN'den yükleniyor.
 
 ## Bağlantılar
-- `docs/product.md`, `docs/architecture.md`, `docs/decisions.md`
+- `docs/product.md`, `docs/roadmap.md`, `docs/architecture.md`, `docs/decisions.md`
 - `docs/sessions/2026-12-01-prototype.md`

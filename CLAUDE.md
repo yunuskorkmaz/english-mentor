@@ -2,7 +2,7 @@
 
 Yapay zekâ mentörle canlı sesli İngilizce dersi yapılan web sitesi (Cambly benzeri). Şu an prototip, tek kullanıcı.
 
-Önce `docs/STATUS.md` oku. Ürün istekleri: `docs/product.md`. Teknik yapı: `docs/architecture.md`. Kararlar: `docs/decisions.md`.
+Önce `docs/STATUS.md` oku. Ürün istekleri: `docs/product.md`. Teknik yapı: `docs/architecture.md`. Kararlar: `docs/decisions.md`. Yol haritası (öneri): `docs/roadmap.md`.
 
 ## Komutlar
 - `npm start` → http://localhost:5178
